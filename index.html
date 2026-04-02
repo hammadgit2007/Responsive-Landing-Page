@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header class="header animate-fade-in-down">
+        <h2 class="logo">Hammad.dev</h2>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#what-we-do">What We Do</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#how-we-work">How We Work</a>
+            <button class="download btn">Download</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section animate-fade-in-up">
+            <div class="heading">
+                <h1>
+                    Design UI <br> Web Development <br> Consultant Services
+                </h1>
+                <p>Web designing is the art of creating beautiful and functional websites. <br class="hide-mobile"> It
+                    focuses on layout, colors,
+                    fonts, and overall user experience.</p>
+            </div>
+            <button class="start-project btn">Start A Project Today</button>
+        </section>
+
+        <section class="trusted animate-fade-in-up">
+            <h3>Trusted by the Best Clients</h3>
+            <div class="images">
+                <img style="width:150px;" src="./algolia.jpg" alt="Algolia">
+                <img src="./aws.png" alt="AWS">
+                <img src="./Codecademy.jpg" alt="Codecademy">
+                <img src="./lapa.jpg" alt="Lapa">
+                <img src="./Stripe-Logo.png" alt="Stripe">
+            </div>
+        </section>
+
+        <section id="what-we-do" class="services animate-fade-in-up">
+            <h3 class="section-title">What We Do</h3>
+            <div class="container">
+                <div class="card id">
+                    <h4>Interface Design</h4>
+                    <p>I design modern, user-friendly, and visually appealing interfaces that provide a smooth and
+                        engaging user experience.</p>
+                    <a href="#" class="learn">Learn more</a>
+                </div>
+                <div class="card wa">
+                    <h4>Web Application</h4>
+                    <p>I build responsive and dynamic web applications that work smoothly across all devices and deliver
+                        a great user experience.</p>
+                    <a href="#" class="learn">Learn more</a>
+                </div>
+                <div class="card sd">
+                    <h4>Software Development</h4>
+                    <p>I develop efficient and reliable software solutions that solve real-world problems and improve
+                        system performance.</p>
+                    <a href="#" class="learn">Learn more</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-we-work" class="how-we-work animate-fade-in-up">
+            <h3 class="section-title">How We Work</h3>
+            <div class="container process-grid">
+                <div class="process-card id">
+                    <div class="step-num">01</div>
+                    <h4>Discover & Plan</h4>
+                    <p>We start by understanding your goals, target audience, and requirements to create a solid
+                        strategy.</p>
+                </div>
+                <div class="process-card wa">
+                    <div class="step-num">02</div>
+                    <h4>Design & Develop</h4>
+                    <p>Our team brings the strategy to life with stunning visuals and clean, scalable code.</p>
+                </div>
+                <div class="process-card sd">
+                    <div class="step-num">03</div>
+                    <h4>Test & Launch</h4>
+                    <p>We rigorously test for performance and bugs before a smooth deployment to the world.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing animate-fade-in-up">
+            <h3 class="section-title">Pricing</h3>
+            <div class="container pricing-grid">
+                <div class="price-card">
+                    <h4>Basic Edition</h4>
+                    <div class="price">$99<span>/project</span></div>
+                    <ul class="features">
+                        <li>Responsive Landing Page</li>
+                        <li>Basic SEO Setup</li>
+                        <li>5 Revisions</li>
+                        <li>1 Month Support</li>
+                    </ul>
+                    <button class="btn price-btn">Get Started</button>
+                </div>
+                <div class="price-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <h4>Pro Edition</h4>
+                    <div class="price">$499<span>/project</span></div>
+                    <ul class="features">
+                        <li>Multiple Page Website</li>
+                        <li>Advanced SEO & Analytics</li>
+                        <li>Unlimited Revisions</li>
+                        <li>6 Months Support</li>
+                    </ul>
+                    <button class="btn price-btn popular-btn">Get Started</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-col">
+            <h3>Services</h3>
+            <p>DevOps <br> Development <br> Consultants</p>
+        </div>
+        <div class="footer-col">
+            <h3>Clients</h3>
+            <p>lapa Ninja <br> Code Academy <br> Algolia</p>
+        </div>
+        <div class="contact footer-col">
+            <h3>Contact Us</h3>
+            <p>+923038528648</p>
+            <a href="https://wa.me/923349695264">Chat On Whatsapp</a>
+            <a href="mailto:hammad30307@gmail.com">hammad30307@gmail.com</a>
+        </div>
+    </footer>
+    <p class="copyright">© 2026 Hammad Khan. All Rights Reserved</p>
+
+</html>
